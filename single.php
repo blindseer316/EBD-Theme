@@ -1,9 +1,9 @@
 <?php get_header(); ?>
 
-<main class="py-24 bg-page min-h-screen">
+<main class="py-24 min-h-screen post-content">
     <div class="max-w-4xl mx-auto px-6">
         
-        <div class="mb-12">
+        <div class="py-12">
             <a href="<?php echo get_permalink( get_option( 'page_for_posts' ) ); ?>" class="inline-flex items-center space-x-2 text-primary font-bold uppercase text-xs tracking-widest hover:text-secondary transition-colors mb-8">
                 <i class="ph-bold ph-arrow-left"></i>
                 <span>Back to Insights</span>
@@ -19,7 +19,7 @@
                     <span class="text-primary"><?php the_category( ', ' ); ?></span>
                 </div>
                 
-                <h1 class="text-5xl md:text-7xl font-black text-secondary tracking-tighter leading-tight mb-8">
+                <h1 class="text-5xl md:text-7xl tracking-tighter leading-tight mb-8">
                     <?php the_title(); ?>
                 </h1>
 
@@ -30,9 +30,10 @@
                 <?php endif; ?>
             </header>
 
-            <article class="prose prose-lg md:prose-xl max-w-none prose-headings:font-black prose-a:text-primary hover:prose-a:text-primary-dark prose-img:rounded-3xl prose-img:shadow-xl">
+            <article class="prose max-w-none">
                 <?php the_content(); ?>
             </article>
+ 
 
         <?php endwhile; ?>
     </div>

@@ -1,6 +1,6 @@
 <?php get_header(); ?>
 
-<main class="py-24 bg-page min-h-screen">
+<main class="py-24 min-h-screen">
     <div class="max-w-4xl mx-auto px-6">
         <?php while ( have_posts() ) : the_post(); ?>
             

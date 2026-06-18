@@ -5,7 +5,7 @@
 
 get_header(); ?>
 
-<main class="bg-page min-h-screen">
+<main class="min-h-screen">
     <?php 
     if ( have_posts() ) : 
         while ( have_posts() ) : the_post();

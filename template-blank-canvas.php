@@ -8,10 +8,10 @@
 <head>
     <meta charset="<?php bloginfo( 'charset' ); ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <?php wp_head(); // CRITICAL: Loads Tailwind, Fonts, and SEO ?>
+    <?php wp_head(); ?>
 </head>
 
-<body <?php body_class('antialiased bg-page text-text-main'); ?>>
+<body <?php body_class('antialiased text-text-main'); ?>>
 
     <main>
         <?php 
